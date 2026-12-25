@@ -17,13 +17,7 @@
       --paper: #fffdf9;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Cairo', sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; -webkit-tap-highlight-color: transparent; }
 
     body {
       min-height: 100vh;
@@ -32,7 +26,6 @@
       overflow-x: hidden;
     }
 
-    /* شاشة الظرف والورقة الداخلية */
     #lockScreen {
       min-height: 100vh;
       background: linear-gradient(155deg, #ff85ab 0%, #e91e63 58%, #7d0c3f 100%);
@@ -69,9 +62,7 @@
     details.env-details > summary::before {
       content: "";
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       height: 55%;
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.28), rgba(255, 138, 175, 0.1));
       clip-path: polygon(0 0, 100% 0, 50% 100%);
@@ -83,18 +74,12 @@
     details.env-details[open] > summary { display: none; }
 
     .seal {
-      position: relative;
-      z-index: 2;
-      width: 70px;
-      height: 70px;
-      margin: 0 auto 14px;
+      position: relative; z-index: 2;
+      width: 70px; height: 70px; margin: 0 auto 14px;
       border-radius: 50%;
       background: radial-gradient(circle at 30% 30%, #fff7d4, #d4af37 72%, #8a6610);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 28px;
-      border: 2px solid #fff9e0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px; border: 2px solid #fff9e0;
       box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
     }
 
@@ -119,37 +104,23 @@
     .paper-heart { font-size: 1.65rem; margin-bottom: 10px; }
 
     .pass-input {
-      width: 100%;
-      padding: 12px 16px;
-      border-radius: 50px;
-      border: 2px solid #f48fb1;
-      font-size: 1rem;
-      font-weight: 700;
-      text-align: center;
-      color: var(--rose-dark);
-      outline: none;
-      margin-bottom: 12px;
-      background: #ffffff;
+      width: 100%; padding: 12px 16px; border-radius: 50px;
+      border: 2px solid #f48fb1; font-size: 1rem; font-weight: 700;
+      text-align: center; color: var(--rose-dark); outline: none;
+      margin-bottom: 12px; background: #ffffff;
     }
 
     .pass-input:focus { border-color: var(--rose); }
 
     .submit-btn {
-      width: 100%;
-      padding: 12px 18px;
-      border: none;
-      border-radius: 50px;
+      width: 100%; padding: 12px 18px; border: none; border-radius: 50px;
       background: linear-gradient(135deg, #ec407a, #ad1457);
-      color: #ffffff;
-      font-size: 1rem;
-      font-weight: 800;
-      cursor: pointer;
+      color: #ffffff; font-size: 1rem; font-weight: 800; cursor: pointer;
       box-shadow: 0 8px 18px rgba(194, 24, 91, 0.28);
     }
 
     .err-msg { color: #c62828; font-size: 0.92rem; font-weight: 800; margin-top: 10px; min-height: 22px; }
 
-    /* الصفحة الثانية */
     #mainPage { display: none; max-width: 540px; margin: 0 auto; padding: 28px 16px 48px; }
     #mainPage.active { display: block; }
 
@@ -159,50 +130,30 @@
 
     .counter-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
     .counter-item {
-      background: rgba(255, 255, 255, 0.96);
-      border-radius: 18px;
-      padding: 13px 6px;
-      text-align: center;
-      box-shadow: 0 10px 24px rgba(194, 24, 91, 0.13);
+      background: rgba(255, 255, 255, 0.96); border-radius: 18px; padding: 13px 6px;
+      text-align: center; box-shadow: 0 10px 24px rgba(194, 24, 91, 0.13);
       border: 1.5px solid rgba(229, 190, 83, 0.45);
     }
 
     .num { font-size: 1.55rem; font-weight: 800; color: var(--rose); }
     .lbl { font-size: 0.85rem; font-weight: 700; color: #7c4d61; }
 
-    /* ركن الأغنية الفخم */
     .music-card {
       background: linear-gradient(135deg, #fffdfd 0%, #ffe9f2 55%, #fff5e2 100%);
-      border-radius: 64px;
-      padding: 10px 14px;
-      margin: 22px 0 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      border-radius: 64px; padding: 10px 14px; margin: 22px 0 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
       box-shadow: 0 14px 30px rgba(194, 24, 91, 0.18), inset 0 0 0 1.6px rgba(212, 175, 55, 0.72);
     }
 
     .disc {
-      position: relative;
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      padding: 3px;
+      position: relative; width: 64px; height: 64px; border-radius: 50%; padding: 3px;
       background: conic-gradient(#ff5c8a, #d4af37, #c2185b, #f7df8b, #ff5c8a);
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      flex-shrink: 0; display: flex; align-items: center; justify-content: center;
     }
 
     .disc img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      animation: spinDisc 7s linear infinite;
-      animation-play-state: paused;
+      width: 100%; height: 100%; border-radius: 50%; object-fit: cover;
+      animation: spinDisc 7s linear infinite; animation-play-state: paused;
     }
 
     .disc.spinning img { animation-play-state: running; }
@@ -211,23 +162,14 @@
 
     .music-name { flex: 1; text-align: center; font-size: 0.98rem; font-weight: 800; color: var(--rose-dark); }
     .music-btn {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      border: 1.5px solid #fff1bd;
-      background: linear-gradient(135deg, #ec407a, #880e4f);
-      color: #ffffff;
-      font-size: 1.05rem;
-      cursor: pointer;
-      flex-shrink: 0;
+      width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid #fff1bd;
+      background: linear-gradient(135deg, #ec407a, #880e4f); color: #ffffff;
+      font-size: 1.05rem; cursor: pointer; flex-shrink: 0;
     }
 
-    /* البطاقات */
     .cards { display: flex; flex-direction: column; gap: 22px; }
     .card {
-      background: rgba(255, 255, 255, 0.96);
-      border-radius: 22px;
-      overflow: hidden;
+      background: rgba(255, 255, 255, 0.96); border-radius: 22px; overflow: hidden;
       box-shadow: 0 12px 28px rgba(194, 24, 91, 0.14);
       border: 1.5px solid rgba(255, 182, 193, 0.72);
     }
@@ -235,55 +177,22 @@
     .card img, .card video { width: 100%; display: block; }
     .card video { background: #1a0610; }
     .card-text {
-      padding: 16px 18px;
-      text-align: center;
-      font-size: 1.05rem;
-      font-weight: 700;
-      line-height: 1.85;
-      color: #4a1830;
-      border-top: 2px solid #fce4ec;
-      white-space: pre-line;
+      padding: 16px 18px; text-align: center; font-size: 1.05rem; font-weight: 700;
+      line-height: 1.85; color: #4a1830; border-top: 2px solid #fce4ec; white-space: pre-line;
     }
 
-    /* تواصل واتساب والتوقيع */
-    .footer {
-      margin-top: 32px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-    }
-
+    .footer { margin-top: 32px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; }
     .wa-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: linear-gradient(135deg, #25d366, #128c7e);
-      color: #ffffff;
-      text-decoration: none;
-      padding: 13px 28px;
-      border-radius: 50px;
-      font-size: 1.04rem;
-      font-weight: 800;
-      box-shadow: 0 10px 22px rgba(37, 211, 102, 0.3);
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, #25d366, #128c7e); color: #ffffff;
+      text-decoration: none; padding: 13px 28px; border-radius: 50px;
+      font-size: 1.04rem; font-weight: 800; box-shadow: 0 10px 22px rgba(37, 211, 102, 0.3);
     }
-
-    .wa-icon {
-      width: 22px;
-      height: 22px;
-      flex-shrink: 0;
-    }
-
+    .wa-icon { width: 22px; height: 22px; flex-shrink: 0; }
     .sign {
-      background: rgba(255, 255, 255, 0.95);
-      border: 1.5px solid rgba(212, 175, 55, 0.65);
-      border-radius: 24px;
-      padding: 14px 28px;
-      font-size: 1.08rem;
-      font-weight: 800;
-      line-height: 1.8;
-      color: var(--rose-dark);
+      background: rgba(255, 255, 255, 0.95); border: 1.5px solid rgba(212, 175, 55, 0.65);
+      border-radius: 24px; padding: 14px 28px; font-size: 1.08rem; font-weight: 800;
+      line-height: 1.8; color: var(--rose-dark);
     }
   </style>
 </head>
@@ -291,7 +200,7 @@
 
   <section id="lockScreen">
     <div class="envelope-card">
-      <details class="env-details" id="envDetails">
+      <details class="env-details" id="envDetails" open>
         <summary>
           <div class="seal">💌</div>
           <div class="open-title">دوسي هنا يا 𝑳𝒐𝒌𝒂</div>
@@ -299,7 +208,7 @@
         </summary>
         <div id="paperBox">
           <div class="paper-heart">💖</div>
-          <input type="password" id="passInput" class="pass-input" placeholder="مــلوكــتــي" autocomplete="off" />
+          <input type="text" id="passInput" class="pass-input" placeholder="مــلوكــتــي" autocomplete="off" autocapitalize="none" autocorrect="off" />
           <button type="button" class="submit-btn" id="submitBtn">دوسي هنا يا روحي</button>
           <div id="errMsg" class="err-msg"></div>
         </div>
@@ -334,21 +243,18 @@
         <img src="IMG-20261225-WA0005.jpg" alt="صورة 1" />
         <p class="card-text">اللهم إني استودعتك تفاصيل يومها، فاجعلها أيسر وأجمل مما تتمنى💕🌝</p>
       </article>
-
       <article class="card">
         <video class="story-video" controls playsinline preload="none">
           <source src="lv_7683962197222968596_20261225115146.mp4" type="video/mp4" />
         </video>
         <p class="card-text">اللهم إني استودعتك قلبها وضحكتها، واجعلها في ودائعك التي لا تضيع🌝🤍</p>
       </article>
-
       <article class="card">
         <video class="story-video" controls playsinline preload="none">
           <source src="lv_7574168273508404533_20261225115553.mp4" type="video/mp4" />
         </video>
         <p class="card-text">أغرب حاجة في البدايات إنك بتحس إنك كنت مستني شخص معين، وبعدين يطلع هو.♥</p>
       </article>
-
       <article class="card">
         <img src="a71ac847fa1cb98577552dd61886122f.jpg" alt="صورة 2" />
         <p class="card-text">إحساس غريب كإننا عارفين بعض من زمان، وإحنا لسه في أول السطر♥</p>
@@ -356,11 +262,97 @@
     </section>
 
     <footer class="footer">
-      <a
-        href="https://api.whatsapp.com/send?phone=+201155852870&text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%B2%D9%8A%20Maloka"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="wa-btn"
-      >
+      <a href="https://api.whatsapp.com/send?phone=+201155852870&text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%B2%D9%8A%20Maloka" target="_blank" rel="noopener noreferrer" class="wa-btn">
         <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.01-2.43.27-.29.59-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.14 1.01-2.43.27-.29.59-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.64-.07.17-.2.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z" />
+        </svg>
+        <span>تواصل واتساب</span>
+      </a>
+      <div class="sign">من 𝑯𝒐𝒔𝒔𝒂𝒎 لـــ 𝑴𝒂𝒍𝒐𝒌𝒂</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const passInput = document.getElementById('passInput');
+      const submitBtn = document.getElementById('submitBtn');
+      const errMsg = document.getElementById('errMsg');
+      const lockScreen = document.getElementById('lockScreen');
+      const mainPage = document.getElementById('mainPage');
+      const envDetails = document.getElementById('envDetails');
+      const audio = document.getElementById('audio');
+      const musicBtn = document.getElementById('musicBtn');
+      const disc = document.getElementById('disc');
+      const musicName = document.querySelector('.music-name');
+      const videos = Array.from(document.querySelectorAll('.story-video'));
+
+      // ابدأ الظرف مغلقاً لكي يفتحه المستخدم بضغطة واحدة
+      if (envDetails) envDetails.removeAttribute('open');
+
+      function setMusicUI(playing) {
+        musicBtn.textContent = playing ? '❚❚' : '▶';
+        disc.classList.toggle('spinning', playing);
+      }
+
+      audio.addEventListener('error', () => {
+        if (musicName) musicName.textContent = 'تأكد من رفع ambtgherm.mp3 بنفس الاسم';
+        setMusicUI(false);
+      });
+
+      function playAudio() {
+        videos.forEach((vid) => { if (!vid.paused) vid.pause(); });
+        audio.play().then(() => setMusicUI(true)).catch(() => setMusicUI(false));
+      }
+
+      musicBtn.addEventListener('click', () => {
+        if (audio.paused) playAudio();
+        else { audio.pause(); setMusicUI(false); }
+      });
+
+      videos.forEach((vid) => {
+        vid.addEventListener('play', () => {
+          if (!audio.paused) { audio.pause(); setMusicUI(false); }
+          videos.forEach((other) => { if (other !== vid && !other.paused) other.pause(); });
+        });
+      });
+
+      function unlockPage() {
+        errMsg.textContent = '';
+        lockScreen.style.setProperty('display', 'none', 'important');
+        mainPage.classList.add('active');
+        mainPage.style.setProperty('display', 'block', 'important');
+        window.scrollTo(0, 0);
+        playAudio();
+      }
+
+      function checkPassword(e) {
+        if (e) e.preventDefault();
+        const val = (passInput.value || '').trim().toLowerCase();
+        if (val === 'loka21') {
+          unlockPage();
+        } else {
+          errMsg.textContent = 'الباسورد غلط يا قلبي';
+        }
+      }
+
+      submitBtn.addEventListener('click', checkPassword);
+      submitBtn.addEventListener('touchend', checkPassword, { passive: false });
+      passInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') checkPassword(e);
+      });
+
+      const targetDate = new Date(2027, 3, 21, 0, 0, 0).getTime();
+      function updateTimer() {
+        const diff = Math.max(0, targetDate - Date.now());
+        document.getElementById('day').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        document.getElementById('hr').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+        document.getElementById('min').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        document.getElementById('sec').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+      }
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    })();
+  </script>
+</body>
+</html>
